@@ -9,5 +9,36 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261215-163345-F83B-ThreeTermBalancedRainbowThreshold",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "7715da708f1d0c19cc6fd12f2afc192eb4bc01d5b0da3c94db2771fcd0a3fc5d",
+      "source": {
+        "revision": "30d3183e5f085593042494fff05614357c7b20c7",
+        "path": "README.md",
+        "sha256": "0ad5bea1cdf10959e16642239c1e50aa7218cc4cc7f8d8cc5bec6aa3d48db734",
+        "authors": [
+          "Veselin Jungić",
+          "Radoš Radoičić",
+          "Maria Axenovich",
+          "Dmitri Fon-Der-Flaass"
+        ],
+        "locator": "Open Problem Garden, node 426, Discussion, third paragraph, three terms",
+        "prior_credit": "Open Problem Garden cites the independent results of Jungić and Radoičić and of Axenovich and Fon-Der-Flaass."
+      },
+      "reading": {
+        "en": {
+          "statement": "The exact threshold for three terms is $T_3=3$.",
+          "title": "Three colors force a rainbow three-term progression",
+          "value": "This exact value checks the minimum convention and isolates the three-term theorem from the growth problem."
+        },
+        "zh": {
+          "statement": "三项全异色等差数列的颜色阈值恰为 $T_3=3$。",
+          "title": "等量三染色保证出现三项全异色等差数列",
+          "value": "这个精确值包含充分性和最小性，可单独检验三项数列的结论。"
+        }
+      }
+    }
+  }
 }
