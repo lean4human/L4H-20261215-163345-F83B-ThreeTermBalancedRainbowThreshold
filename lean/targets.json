@@ -12,21 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "7715da708f1d0c19cc6fd12f2afc192eb4bc01d5b0da3c94db2771fcd0a3fc5d",
-      "source": {
-        "revision": "30d3183e5f085593042494fff05614357c7b20c7",
-        "path": "README.md",
-        "sha256": "0ad5bea1cdf10959e16642239c1e50aa7218cc4cc7f8d8cc5bec6aa3d48db734",
-        "authors": [
-          "Veselin Jungić",
-          "Radoš Radoičić",
-          "Maria Axenovich",
-          "Dmitri Fon-Der-Flaass"
-        ],
-        "locator": "Open Problem Garden, node 426, Discussion, third paragraph, three terms",
-        "prior_credit": "Open Problem Garden cites the independent results of Jungić and Radoičić and of Axenovich and Fon-Der-Flaass."
-      },
       "reading": {
         "en": {
           "statement": "The exact threshold for three terms is $T_3=3$.",
@@ -38,7 +23,46 @@
           "title": "等量三染色保证出现三项全异色等差数列",
           "value": "这个精确值包含充分性和最小性，可单独检验三项数列的结论。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "Lengths begin at three and every class has positive size. The last index must be less than the interval size. A positive common difference excludes a constant progression.",
+        "correspondence": {
+          "conclusion": "Both arguments of RainbowThreshold are three. Its first conjunct is the guarantee and the second the minimality.",
+          "correspondence": "Subtract one from each position in the original interval. This preserves the step and all color counts. Positive steps make the last position the largest. Checking increasing pairs of indices tests all distinct pairs. Images in the archive are transcribed from their formula alt text, retaining the source spelling.",
+          "definitions": "RainbowForces demands equal fiber sizes and a progression with pairwise unequal colors. RainbowThreshold selects a successful palette no larger than any other successful palette.",
+          "hypotheses": "A single palette size must work for every positive class size and every balanced coloring. The first term and step can depend on both.",
+          "reviewer": "site-review-N-JUs5dz2mPcuB8Nop0hE5ismt8r-LqIpGZIlqfKVBQ",
+          "scope": "The three-term statement is the first assertion of the final discussion paragraph. The following two have separate entries.",
+          "source_statement": "The exact threshold for three terms is $T_3=3$."
+        },
+        "dependencies": "Mathlib supplies finite ranges, filtering and cardinalities. The target defines both the forcing property and its least positive palette size. It assumes no prior estimate.",
+        "domains": "All counts are natural numbers with explicit positivity conditions. The palette Fin t has t distinct labels. Each coloring on the finite interval extends to the naturals since t is positive.",
+        "evidence": {
+          "audit_sha256": "324a9cd28984328bd5a31656551495968b8910498090a23580df549cc5bba657",
+          "owner_pull_request": 1,
+          "proposal_sha256": "f51d22e131276e16e2598b572cee9e9c2774e3ba25618528826d4507ede8c31f"
+        },
+        "nonvacuity": "For every positive t and n, consecutive blocks of length n give a balanced coloring. At multiplicity one, every interval of at least k colors has a rainbow progression of length k. Fewer colors cannot suffice at any multiplicity.",
+        "preparer": "site-publication-30d3183e5f085593042494fff05614357c7b20c7",
+        "reviewer": "site-review-N-JUs5dz2mPcuB8Nop0hE5ismt8r-LqIpGZIlqfKVBQ",
+        "source_sha256": "0ad5bea1cdf10959e16642239c1e50aa7218cc4cc7f8d8cc5bec6aa3d48db734",
+        "target_digest": "7715da708f1d0c19cc6fd12f2afc192eb4bc01d5b0da3c94db2771fcd0a3fc5d"
+      },
+      "source": {
+        "authors": [
+          "Veselin Jungić",
+          "Radoš Radoičić",
+          "Maria Axenovich",
+          "Dmitri Fon-Der-Flaass"
+        ],
+        "locator": "Open Problem Garden, node 426, Discussion, third paragraph, three terms",
+        "path": "README.md",
+        "prior_credit": "Open Problem Garden cites the independent results of Jungić and Radoičić and of Axenovich and Fon-Der-Flaass.",
+        "revision": "30d3183e5f085593042494fff05614357c7b20c7",
+        "sha256": "0ad5bea1cdf10959e16642239c1e50aa7218cc4cc7f8d8cc5bec6aa3d48db734"
+      },
+      "state": "ready",
+      "target_digest": "7715da708f1d0c19cc6fd12f2afc192eb4bc01d5b0da3c94db2771fcd0a3fc5d"
     }
   }
 }
